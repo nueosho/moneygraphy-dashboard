@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T05:27:18Z",
+  "updated_at": "2026-12-25T05:10:40Z",
   "weekly_comparison": {
     "subscriber": {
       "current": 930000,
-      "delta": 3000,
-      "rate": 0.32
+      "delta": 2000,
+      "rate": 0.22
     },
     "comments": {
-      "current": 51512,
-      "delta": -5,
-      "rate": -0.01
+      "current": 51516,
+      "delta": 1,
+      "rate": 0.0
     },
     "views": {
-      "current": 57017409,
-      "delta": 239990,
-      "rate": 0.42
+      "current": 57036835,
+      "delta": 209564,
+      "rate": 0.37
     }
   },
   "target_channel": {
     "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
     "name": "머니그라피",
     "subscriber_count": 930000,
-    "view_count": 305262414,
+    "view_count": 305441724,
     "video_count": 854,
     "recent_videos": [
       {
@@ -33,9 +33,9 @@
         "episode_number": null,
         "duration_seconds": 312,
         "is_short": false,
-        "view_count": 256550,
-        "like_count": 2718,
-        "comment_count": 1813,
+        "view_count": 257188,
+        "like_count": 2719,
+        "comment_count": 1816,
         "like_rate": 1.06,
         "comment_rate": 0.71,
         "is_outlier": false,
@@ -88,12 +88,12 @@
     "longform_trend": [
       {
         "date": "2026-12-02",
-        "view_count": 256550,
+        "view_count": 257188,
         "videos": [
           {
             "video_id": "OoifLilLWzA",
             "title": "현대판 장인정신을 찾아서 w.김간지 | 무아지경 티저",
-            "view_count": 256550
+            "view_count": 257188
           }
         ]
       }
@@ -112,17 +112,17 @@
         "name": "무아지경 티저",
         "status": "방영중",
         "episode_count": 1,
-        "avg_view_count": 256550,
-        "avg_like_count": 2718,
-        "avg_comment_count": 1813,
+        "avg_view_count": 257188,
+        "avg_like_count": 2719,
+        "avg_comment_count": 1816,
         "latest_episode": {
           "video_id": "OoifLilLWzA",
           "title": "현대판 장인정신을 찾아서 w.김간지 | 무아지경 티저",
           "published_at": "2026-12-02",
           "episode_number": null,
-          "view_count": 256550,
-          "like_count": 2718,
-          "comment_count": 1813,
+          "view_count": 257188,
+          "like_count": 2719,
+          "comment_count": 1816,
           "like_rate": 1.06,
           "comment_rate": 0.71
         },
@@ -167,7 +167,7 @@
         "name": "토킹헤즈",
         "status": "종영",
         "episode_count": 26,
-        "avg_view_count": 447531,
+        "avg_view_count": 447552,
         "avg_like_count": 4304,
         "avg_comment_count": 392,
         "latest_episode": {
@@ -175,8 +175,8 @@
           "title": "보이스피싱도 산업이다?! 연매출 1조 클럽 가입해버린 보이스피싱 산업 파헤치기 (w. 최승락, 박중현, 이병찬) | 토킹 헤즈 2",
           "published_at": "2026-10-01",
           "episode_number": 2,
-          "view_count": 227305,
-          "like_count": 432,
+          "view_count": 227341,
+          "like_count": 431,
           "comment_count": 33,
           "like_rate": 0.19,
           "comment_rate": 0.01
@@ -186,14 +186,14 @@
           "title": "\"프로에게 중요한 것은 운동장 안에서 태도와 인성이라고 생각합니다\" (w. 이택근) | 토킹 헤즈 2",
           "published_at": "2026-09-17",
           "episode_number": 2,
-          "view_count": 309586,
+          "view_count": 309614,
           "like_count": 685,
           "comment_count": 100,
           "like_rate": 0.22,
           "comment_rate": 0.03
         },
         "delta": {
-          "likes": -253,
+          "likes": -254,
           "comments": -67
         }
       },
@@ -901,6 +901,23 @@
   ],
   "daily_records": [
     {
+      "id": 267,
+      "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
+      "record_date": "2026-12-25",
+      "subscriber_count": 930000,
+      "total_view_count": 8155100,
+      "total_comment_count": 7364,
+      "total_like_count": 53032,
+      "longform_view_count": 4225430,
+      "longform_comment_count": 5324,
+      "longform_like_count": 19983,
+      "shortform_view_count": 3929670,
+      "shortform_comment_count": 2040,
+      "shortform_like_count": 33049,
+      "longform_upload_count": 0,
+      "shortform_upload_count": 0
+    },
+    {
       "id": 266,
       "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
       "record_date": "2026-12-24",
@@ -1477,23 +1494,6 @@
       "shortform_like_count": 32320,
       "longform_upload_count": 0,
       "shortform_upload_count": 0
-    },
-    {
-      "id": 231,
-      "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
-      "record_date": "2026-11-18",
-      "subscriber_count": 914000,
-      "total_view_count": 7676280,
-      "total_comment_count": 5399,
-      "total_like_count": 49429,
-      "longform_view_count": 3896987,
-      "longform_comment_count": 3430,
-      "longform_like_count": 17136,
-      "shortform_view_count": 3779293,
-      "shortform_comment_count": 1969,
-      "shortform_like_count": 32293,
-      "longform_upload_count": 0,
-      "shortform_upload_count": 0
     }
   ],
   "competitors": [
@@ -1504,7 +1504,7 @@
       "subscriber_count": 3750000,
       "weekly_growth": 0,
       "weekly_growth_rate": 0.0,
-      "avg_views_per_video": 853161,
+      "avg_views_per_video": 872220,
       "weekly_upload_count": 5,
       "weekly_longform_count": 5,
       "weekly_shortform_count": 0,
@@ -1568,59 +1568,66 @@
       ],
       "recent_videos": [
         {
+          "video_id": "k2h-JQkMhjQ",
+          "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
+          "published_at": "2026-12-24",
+          "view_count": 384483,
+          "is_short": false
+        },
+        {
           "video_id": "WLwaBQmWTgI",
           "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
           "published_at": "2026-12-23",
-          "view_count": 521035,
+          "view_count": 685462,
           "is_short": false
         },
         {
           "video_id": "nb6ZPXSXMA4",
           "title": "?? 누가 미국의 동맹인건가요?",
           "published_at": "2026-12-22",
-          "view_count": 840344,
+          "view_count": 927212,
           "is_short": false
         },
         {
           "video_id": "o_G3QC34UQw",
           "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
           "published_at": "2026-12-21",
-          "view_count": 567724,
+          "view_count": 581898,
           "is_short": false
         },
         {
           "video_id": "WEfJhskBwx0",
           "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
           "published_at": "2026-12-18",
-          "view_count": 844448,
+          "view_count": 854856,
           "is_short": false
         },
         {
           "video_id": "qP4qddEBSBg",
           "title": "AI 안경은 돌파구가 될 수 있을까?",
           "published_at": "2026-12-17",
-          "view_count": 714439,
+          "view_count": 719497,
           "is_short": false
         },
         {
           "video_id": "9hx55f67KIE",
           "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
           "published_at": "2026-12-16",
-          "view_count": 1130850,
+          "view_count": 1143999,
           "is_short": false
         },
         {
           "video_id": "eWecZQo_Hsw",
           "title": "19년 권력에서 내려간 네타냐후 전 총리",
           "published_at": "2026-12-15",
-          "view_count": 1336130,
+          "view_count": 1347220,
           "is_short": false
         },
         {
           "video_id": "8v6IGo-qLr8",
           "title": "머스크가 K-주식시장에서 배워야 하는 것",
           "published_at": "2026-12-14",
-          "view_count": 1081088,
+          "view_count": 1084910,
           "is_short": false
         },
         {
@@ -1628,13 +1635,6 @@
           "title": "[슈카월드] 테슬라, 스페이스X 합병은 왜 실패했나/ 네타냐후 이스라엘 총리 실각 / 산타랠리의 조건 / 아시안계 이민자 사망사건으로 난리난 뉴욕/ 곤경에 빠진 저가항공사",
           "published_at": "2026-12-13",
           "view_count": 61926,
-          "is_short": false
-        },
-        {
-          "video_id": "rf4jGjNm0H8",
-          "title": "확실하게 망한 것 같은 글로벌 조별과제",
-          "published_at": "2026-12-12",
-          "view_count": 1241659,
           "is_short": false
         }
       ]
@@ -1646,7 +1646,7 @@
       "subscriber_count": 3380000,
       "weekly_growth": 10000,
       "weekly_growth_rate": 0.32,
-      "avg_views_per_video": 2002330,
+      "avg_views_per_video": 1943575,
       "weekly_upload_count": 12,
       "weekly_longform_count": 5,
       "weekly_shortform_count": 7,
@@ -1710,73 +1710,73 @@
       ],
       "recent_videos": [
         {
+          "video_id": "8lkses0f97M",
+          "title": "안산타클로스의 선물 대잔치",
+          "published_at": "2026-12-24",
+          "view_count": 471151,
+          "is_short": false
+        },
+        {
+          "video_id": "qqvA66gZ7Wg",
+          "title": "효연의 꿈",
+          "published_at": "2026-12-24",
+          "view_count": 247433,
+          "is_short": true
+        },
+        {
           "video_id": "vG8NLUULdQg",
           "title": "요즘 세대는 어떤 신조어를 쓸까?",
           "published_at": "2026-12-23",
-          "view_count": 732811,
+          "view_count": 1028269,
           "is_short": false
         },
         {
           "video_id": "NBc7adWdzkU",
           "title": "싸패를 뜻하는 신조어",
           "published_at": "2026-12-23",
-          "view_count": 239553,
+          "view_count": 295766,
           "is_short": true
         },
         {
           "video_id": "G02SGV235E8",
           "title": "도통 헷갈려서 알 수 없는 것들",
           "published_at": "2026-12-22",
-          "view_count": 1280414,
+          "view_count": 1397820,
           "is_short": false
         },
         {
           "video_id": "KShw0X-PIwU",
           "title": "닭도리탕 논란",
           "published_at": "2026-12-22",
-          "view_count": 1311931,
+          "view_count": 1399083,
           "is_short": true
         },
         {
           "video_id": "RQE5XjznjRE",
           "title": "절대 야채 안 먹는 사람들 vs 절대 야채 먹는 사람",
           "published_at": "2026-12-21",
-          "view_count": 987275,
+          "view_count": 1024965,
           "is_short": false
         },
         {
           "video_id": "8ftx2TRRbGg",
           "title": "무시하지 마!",
           "published_at": "2026-12-21",
-          "view_count": 1579683,
+          "view_count": 1694148,
           "is_short": true
         },
         {
           "video_id": "pcQn5pHPUAE",
           "title": "개구리소년 사건 알아보기",
           "published_at": "2026-12-20",
-          "view_count": 4551458,
+          "view_count": 4837601,
           "is_short": false
         },
         {
           "video_id": "OOzi3bXHYkQ",
           "title": "그때가 좋았지...",
           "published_at": "2026-12-20",
-          "view_count": 292241,
-          "is_short": true
-        },
-        {
-          "video_id": "AE6ssE6uHgk",
-          "title": "와꾸",
-          "published_at": "2026-12-19",
-          "view_count": 420326,
-          "is_short": true
-        },
-        {
-          "video_id": "sxw17EANw9U",
-          "title": "성형의 장단점",
-          "published_at": "2026-12-18",
-          "view_count": 2158244,
+          "view_count": 301452,
           "is_short": true
         }
       ]
@@ -1788,10 +1788,10 @@
       "subscriber_count": 1130000,
       "weekly_growth": 7000,
       "weekly_growth_rate": 0.76,
-      "avg_views_per_video": 666647,
-      "weekly_upload_count": 9,
+      "avg_views_per_video": 682393,
+      "weekly_upload_count": 10,
       "weekly_longform_count": 1,
-      "weekly_shortform_count": 8,
+      "weekly_shortform_count": 9,
       "growth_history": [
         {
           "date": "2026-03-25",
@@ -1852,73 +1852,73 @@
       ],
       "recent_videos": [
         {
+          "video_id": "ZI8GkYEa5zM",
+          "title": "크리스마스에만 먹히는 고백법",
+          "published_at": "2026-12-25",
+          "view_count": 17506,
+          "is_short": true
+        },
+        {
+          "video_id": "p76ivPJocSc",
+          "title": "크리스마스에 고백 성공하는 사람과 실패하는 사람의 차이ㅣ영업중EP.91",
+          "published_at": "2026-12-24",
+          "view_count": 775400,
+          "is_short": false
+        },
+        {
           "video_id": "PNU0bQ1dTgA",
           "title": "남자들이 외출 허락 받는 법",
           "published_at": "2026-12-23",
-          "view_count": 208585,
+          "view_count": 246525,
           "is_short": true
         },
         {
           "video_id": "Fdf0foUp-0Y",
           "title": "모두가 놀란 원훈 부부 실제 통화",
           "published_at": "2026-12-22",
-          "view_count": 2783163,
+          "view_count": 2884242,
           "is_short": true
         },
         {
           "video_id": "-VMPDOzxHW8",
           "title": "연인 사이 전날 통보 논쟁",
           "published_at": "2026-12-21",
-          "view_count": 547174,
+          "view_count": 570810,
           "is_short": true
         },
         {
           "video_id": "zvL8NneMLi4",
           "title": "조롱도 정성이다",
           "published_at": "2026-12-20",
-          "view_count": 71286,
+          "view_count": 72794,
           "is_short": true
         },
         {
           "video_id": "HAt2aO1sEN4",
           "title": "수 보이는 술자리 끼 부리기",
           "published_at": "2026-12-20",
-          "view_count": 74415,
+          "view_count": 80734,
           "is_short": true
         },
         {
           "video_id": "5wmWP6uZM8I",
           "title": "술자리에서 제일 다급할 때",
           "published_at": "2026-12-19",
-          "view_count": 113107,
+          "view_count": 117687,
           "is_short": true
         },
         {
           "video_id": "M5SkDgbZJAI",
           "title": "관심 없으면 절대 안 하는 행동",
           "published_at": "2026-12-19",
-          "view_count": 293220,
+          "view_count": 308254,
           "is_short": true
         },
         {
           "video_id": "XO1XMta-DT8",
           "title": "보편적인 남자 청결 기준?",
           "published_at": "2026-12-18",
-          "view_count": 187506,
-          "is_short": true
-        },
-        {
-          "video_id": "zfmX41fGpKc",
-          "title": "친구들 우리 동네 왔다는데 잠깐 인사만 하고 와도 돼?ㅣ영업중EP.90 [EN]",
-          "published_at": "2026-12-17",
-          "view_count": 3070626,
-          "is_short": false
-        },
-        {
-          "video_id": "rUfjmJv_fWM",
-          "title": "이럴 때 친구 사이 되돌아보게 됨",
-          "published_at": "2026-12-15",
-          "view_count": 1251207,
+          "view_count": 197623,
           "is_short": true
         }
       ]
@@ -1930,7 +1930,7 @@
       "subscriber_count": 930000,
       "weekly_growth": 11000,
       "weekly_growth_rate": 1.61,
-      "avg_views_per_video": 256550,
+      "avg_views_per_video": 257188,
       "weekly_upload_count": 0,
       "weekly_longform_count": 0,
       "weekly_shortform_count": 0,
@@ -2001,10 +2001,10 @@
       "subscriber_count": 598000,
       "weekly_growth": 3000,
       "weekly_growth_rate": 0.72,
-      "avg_views_per_video": 167012,
-      "weekly_upload_count": 3,
+      "avg_views_per_video": 145109,
+      "weekly_upload_count": 6,
       "weekly_longform_count": 1,
-      "weekly_shortform_count": 2,
+      "weekly_shortform_count": 5,
       "growth_history": [
         {
           "date": "2026-03-25",
@@ -2065,39 +2065,53 @@
       ],
       "recent_videos": [
         {
+          "video_id": "on9VS4nJfZI",
+          "title": "뉴욕에서 출판사 다닌다고 하면...",
+          "published_at": "2026-12-24",
+          "view_count": 47691,
+          "is_short": true
+        },
+        {
+          "video_id": "rDS2E_BoB7Q",
+          "title": "내은(서 씨를)소(개합니다)",
+          "published_at": "2026-12-24",
+          "view_count": 70139,
+          "is_short": true
+        },
+        {
+          "video_id": "MKP-SrXxmcs",
+          "title": "굿즈 큰손 나가신다 길을 길을 비켜라...",
+          "published_at": "2026-12-24",
+          "view_count": 16250,
+          "is_short": true
+        },
+        {
           "video_id": "GYWK6L3BeXY",
           "title": "일력 편집 n년차의 이스터에그",
           "published_at": "2026-12-22",
-          "view_count": 40652,
+          "view_count": 47379,
           "is_short": true
         },
         {
           "video_id": "S7kd6qufYCs",
           "title": "양띠들 다 모여라~",
           "published_at": "2026-12-22",
-          "view_count": 52863,
+          "view_count": 58848,
           "is_short": true
         },
         {
           "video_id": "XVj-V1YeDuY",
           "title": "\"과학은 자연에 대한 사랑...\" 미국 가서 코스모스 저자한테 우주 얘기 듣다가 과학 입문부터 인류애 충전까지 다 하고 온 뉴욕 48시간 | 뉴욕 일기 EP2",
           "published_at": "2026-12-18",
-          "view_count": 92890,
+          "view_count": 96187,
           "is_short": false
         },
         {
           "video_id": "46ocJ8OJ-l4",
           "title": "도합 33년 차 출판사 부장들이 뉴욕 출판사 대표에게 출판사 성공 신화를 묻다｜뉴욕 일기 EP1",
           "published_at": "2026-12-11",
-          "view_count": 223476,
+          "view_count": 226555,
           "is_short": false
-        },
-        {
-          "video_id": "ozsJDQYKe6Q",
-          "title": "우리는 모두 전문가였다… In New York…",
-          "published_at": "2026-12-10",
-          "view_count": 76179,
-          "is_short": true
         }
       ]
     },
@@ -2179,7 +2193,7 @@
       "subscriber_count": 111000,
       "weekly_growth": 1800,
       "weekly_growth_rate": 2.24,
-      "avg_views_per_video": 39277,
+      "avg_views_per_video": 36864,
       "weekly_upload_count": 6,
       "weekly_longform_count": 1,
       "weekly_shortform_count": 5,
@@ -2243,73 +2257,73 @@
       ],
       "recent_videos": [
         {
+          "video_id": "OBD2TXHbNf8",
+          "title": "슈즈오프에 오신 것을 환영합니다",
+          "published_at": "2026-12-24",
+          "view_count": 2621,
+          "is_short": true
+        },
+        {
+          "video_id": "XlNdw2NCFs0",
+          "title": "아카식 레코드",
+          "published_at": "2026-12-24",
+          "view_count": 13528,
+          "is_short": true
+        },
+        {
           "video_id": "ELIMS6nYbLY",
           "title": "종교를 부정하고 과학을 숭배하는 현대인들 (딥스의 계략?) | 성해영과 슈즈오프 EP.140",
           "published_at": "2026-12-23",
-          "view_count": 26528,
+          "view_count": 40883,
           "is_short": false
         },
         {
           "video_id": "Viuh1LDwxgs",
           "title": "가부장제의 폐해",
           "published_at": "2026-12-21",
-          "view_count": 15600,
+          "view_count": 16440,
           "is_short": true
         },
         {
           "video_id": "kX9D7sJsjOs",
           "title": "장혜영이 생각하는 민주당의 페미니즘 정책",
           "published_at": "2026-12-20",
-          "view_count": 9308,
+          "view_count": 9806,
           "is_short": true
         },
         {
           "video_id": "uqplpfLe0ow",
           "title": "페미니즘과 군대",
           "published_at": "2026-12-19",
-          "view_count": 27827,
+          "view_count": 28431,
           "is_short": true
         },
         {
           "video_id": "FitJlfcIg6w",
           "title": "남녀 임금격차의 진실",
           "published_at": "2026-12-17",
-          "view_count": 25708,
+          "view_count": 27295,
           "is_short": true
         },
         {
           "video_id": "Ca19NqDX9-k",
           "title": "민주주의와 삼권분립",
           "published_at": "2026-12-17",
-          "view_count": 44061,
+          "view_count": 45761,
           "is_short": true
         },
         {
           "video_id": "OFQdIx0IS8o",
           "title": "아직 끝나지 않은 페미니즘 담론 | 장혜영과 슈즈오프 EP.139",
           "published_at": "2026-12-16",
-          "view_count": 42030,
+          "view_count": 42941,
           "is_short": false
         },
         {
           "video_id": "nImlZSjbc1A",
           "title": "손자가 고트인 이유",
           "published_at": "2026-12-14",
-          "view_count": 30412,
-          "is_short": true
-        },
-        {
-          "video_id": "GW17w3LYkl0",
-          "title": "젠슨 황과 중국 역사",
-          "published_at": "2026-12-13",
-          "view_count": 8622,
-          "is_short": true
-        },
-        {
-          "video_id": "b7hPt4GeDAo",
-          "title": "알트만은 찬양받으소서",
-          "published_at": "2026-12-12",
-          "view_count": 16936,
+          "view_count": 30543,
           "is_short": true
         }
       ]
@@ -2318,10 +2332,10 @@
       "channel_id": "UC4JuIRh1xXTaxv9rkZP0f1Q",
       "name": "페페스튜디오",
       "is_target": 0,
-      "subscriber_count": 27800,
+      "subscriber_count": 28000,
       "weekly_growth": 0,
       "weekly_growth_rate": 0.0,
-      "avg_views_per_video": 1400,
+      "avg_views_per_video": 2977,
       "weekly_upload_count": 2,
       "weekly_longform_count": 2,
       "weekly_shortform_count": 0,
@@ -2388,14 +2402,14 @@
           "video_id": "0ZdQa8HkKfU",
           "title": "어머니 방에 만든 작은 꽃밭 | 철로 쓴 편지 EP.02 (feat. 투푸 임송연)",
           "published_at": "2026-12-24",
-          "view_count": 49,
+          "view_count": 384,
           "is_short": false
         },
         {
           "video_id": "cPXJ5sxF5qE",
           "title": "세상에 하나뿐인 딸의 장난감 | 철로 쓴 편지 EP.01 (feat. 헤로키)",
           "published_at": "2026-12-23",
-          "view_count": 2752,
+          "view_count": 5570,
           "is_short": false
         }
       ]
@@ -2404,7 +2418,7 @@
       "channel_id": "UC13cuDfYBb9nRpAT3GFlFlQ",
       "name": "카우치포테이토클럽",
       "is_target": 0,
-      "subscriber_count": 20400,
+      "subscriber_count": 20300,
       "weekly_growth": 1740,
       "weekly_growth_rate": 19.86,
       "avg_views_per_video": 0,
@@ -2523,31 +2537,31 @@
     "avg_views_ranking": [
       {
         "name": "침착맨",
-        "value": 2002330
+        "value": 1943575
       },
       {
         "name": "슈카월드",
-        "value": 853161
+        "value": 872220
       },
       {
         "name": "십이층",
-        "value": 666647
+        "value": 682393
       },
       {
         "name": "머니그라피",
-        "value": 256550
+        "value": 257188
       },
       {
         "name": "민음사TV",
-        "value": 167012
+        "value": 145109
       },
       {
         "name": "SPNS TV",
-        "value": 39277
+        "value": 36864
       },
       {
         "name": "페페스튜디오",
-        "value": 1400
+        "value": 2977
       },
       {
         "name": "오키키ㅇㅋㅋ",
@@ -2565,7 +2579,11 @@
       },
       {
         "name": "십이층",
-        "value": 9
+        "value": 10
+      },
+      {
+        "name": "민음사TV",
+        "value": 6
       },
       {
         "name": "SPNS TV",
@@ -2574,10 +2592,6 @@
       {
         "name": "슈카월드",
         "value": 5
-      },
-      {
-        "name": "민음사TV",
-        "value": 3
       },
       {
         "name": "페페스튜디오",
@@ -2603,19 +2617,19 @@
       "name": "슈카월드",
       "is_target": 0,
       "subscriber_count": 3750000,
-      "avg_views": 913770,
-      "avg_like_rate": 0.629,
-      "avg_comment_rate": 0.068,
-      "short_ratio": 28.2,
-      "video_count": 71
+      "avg_views": 911310,
+      "avg_like_rate": 0.625,
+      "avg_comment_rate": 0.067,
+      "short_ratio": 27.8,
+      "video_count": 72
     },
     {
       "channel_id": "UCUj6rrhMTR9pipbAWBAMvUQ",
       "name": "침착맨",
       "is_target": 0,
       "subscriber_count": 3380000,
-      "avg_views": 2358863,
-      "avg_like_rate": 0.789,
+      "avg_views": 2354422,
+      "avg_like_rate": 0.787,
       "avg_comment_rate": 0.034,
       "short_ratio": 58.2,
       "video_count": 110
@@ -2625,10 +2639,10 @@
       "name": "십이층",
       "is_target": 0,
       "subscriber_count": 1130000,
-      "avg_views": 699400,
-      "avg_like_rate": 0.569,
+      "avg_views": 711988,
+      "avg_like_rate": 0.574,
       "avg_comment_rate": 0.028,
-      "short_ratio": 88.4,
+      "short_ratio": 87.0,
       "video_count": 69
     },
     {
@@ -2636,9 +2650,9 @@
       "name": "머니그라피",
       "is_target": 1,
       "subscriber_count": 930000,
-      "avg_views": 256550,
-      "avg_like_rate": 1.059,
-      "avg_comment_rate": 0.707,
+      "avg_views": 257188,
+      "avg_like_rate": 1.057,
+      "avg_comment_rate": 0.706,
       "short_ratio": 0.0,
       "video_count": 1
     },
@@ -2647,48 +2661,48 @@
       "name": "민음사TV",
       "is_target": 0,
       "subscriber_count": 598000,
-      "avg_views": 155703,
-      "avg_like_rate": 1.493,
-      "avg_comment_rate": 0.047,
-      "short_ratio": 68.2,
-      "video_count": 22
+      "avg_views": 144053,
+      "avg_like_rate": 1.498,
+      "avg_comment_rate": 0.044,
+      "short_ratio": 72.0,
+      "video_count": 25
     },
     {
       "channel_id": "UC2Iko5L69mFarhDJX3htJPg",
       "name": "SPNS TV",
       "is_target": 0,
       "subscriber_count": 111000,
-      "avg_views": 51273,
-      "avg_like_rate": 0.951,
-      "avg_comment_rate": 0.21,
-      "short_ratio": 76.6,
-      "video_count": 47
+      "avg_views": 50586,
+      "avg_like_rate": 0.953,
+      "avg_comment_rate": 0.208,
+      "short_ratio": 77.1,
+      "video_count": 48
     },
     {
       "channel_id": "UC4JuIRh1xXTaxv9rkZP0f1Q",
       "name": "페페스튜디오",
       "is_target": 0,
-      "subscriber_count": 27800,
-      "avg_views": 1400,
-      "avg_like_rate": 12.078,
-      "avg_comment_rate": 4.863,
+      "subscriber_count": 28000,
+      "avg_views": 2977,
+      "avg_like_rate": 4.072,
+      "avg_comment_rate": 2.815,
       "short_ratio": 0.0,
       "video_count": 2
     }
   ],
   "content_insights": {
     "upload_gap_by_views": {
-      "당일(0일)": 536070,
-      "1~3일": 422741,
-      "4~7일": 405299,
+      "당일(0일)": 536072,
+      "1~3일": 422749,
+      "4~7일": 405309,
       "8~14일": 347462,
       "15일+": 640620
     },
     "title_length_by_views": {
-      "~20자": 387202,
-      "21~40자": 507053,
-      "41~60자": 702590,
-      "61자+": 496935
+      "~20자": 387207,
+      "21~40자": 507070,
+      "41~60자": 702592,
+      "61자+": 496993
     },
     "content_type_comparison": {
       "guest": {
@@ -2699,13 +2713,13 @@
       },
       "regular_program": {
         "count": 31,
-        "avg_views": 418569,
+        "avg_views": 418608,
         "avg_likes": 4103,
         "avg_comments": 410
       },
       "standalone": {
         "count": 145,
-        "avg_views": 416177,
+        "avg_views": 416181,
         "avg_likes": 5972,
         "avg_comments": 185
       }
@@ -2718,7 +2732,7 @@
     "remaining": 70000,
     "data_points": 90,
     "enough_data": true,
-    "predicted_date": "2027-02-08",
+    "predicted_date": "2027-02-09",
     "days_remaining": 46,
     "daily_growth_rate": 1510.8,
     "growth_trend": [
@@ -2873,152 +2887,152 @@
         "is_actual": true
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "subscribers": 931510,
         "is_actual": false
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "subscribers": 933021,
         "is_actual": false
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "subscribers": 934532,
         "is_actual": false
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "subscribers": 936043,
         "is_actual": false
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "subscribers": 937554,
         "is_actual": false
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "subscribers": 939064,
         "is_actual": false
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "subscribers": 940575,
         "is_actual": false
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "subscribers": 942086,
         "is_actual": false
       },
       {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "subscribers": 943597,
         "is_actual": false
       },
       {
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "subscribers": 945108,
         "is_actual": false
       },
       {
-        "date": "2027-01-04",
+        "date": "2027-01-05",
         "subscribers": 946618,
         "is_actual": false
       },
       {
-        "date": "2027-01-05",
+        "date": "2027-01-06",
         "subscribers": 948129,
         "is_actual": false
       },
       {
-        "date": "2027-01-06",
+        "date": "2027-01-07",
         "subscribers": 949640,
         "is_actual": false
       },
       {
-        "date": "2027-01-07",
+        "date": "2027-01-08",
         "subscribers": 951151,
         "is_actual": false
       },
       {
-        "date": "2027-01-08",
+        "date": "2027-01-09",
         "subscribers": 952662,
         "is_actual": false
       },
       {
-        "date": "2027-01-09",
+        "date": "2027-01-10",
         "subscribers": 954172,
         "is_actual": false
       },
       {
-        "date": "2027-01-10",
+        "date": "2027-01-11",
         "subscribers": 955683,
         "is_actual": false
       },
       {
-        "date": "2027-01-11",
+        "date": "2027-01-12",
         "subscribers": 957194,
         "is_actual": false
       },
       {
-        "date": "2027-01-12",
+        "date": "2027-01-13",
         "subscribers": 958705,
         "is_actual": false
       },
       {
-        "date": "2027-01-13",
+        "date": "2027-01-14",
         "subscribers": 960216,
         "is_actual": false
       },
       {
-        "date": "2027-01-14",
+        "date": "2027-01-15",
         "subscribers": 961726,
         "is_actual": false
       },
       {
-        "date": "2027-01-15",
+        "date": "2027-01-16",
         "subscribers": 963237,
         "is_actual": false
       },
       {
-        "date": "2027-01-16",
+        "date": "2027-01-17",
         "subscribers": 964748,
         "is_actual": false
       },
       {
-        "date": "2027-01-17",
+        "date": "2027-01-18",
         "subscribers": 966259,
         "is_actual": false
       },
       {
-        "date": "2027-01-18",
+        "date": "2027-01-19",
         "subscribers": 967770,
         "is_actual": false
       },
       {
-        "date": "2027-01-19",
+        "date": "2027-01-20",
         "subscribers": 969280,
         "is_actual": false
       },
       {
-        "date": "2027-01-20",
+        "date": "2027-01-21",
         "subscribers": 970791,
         "is_actual": false
       },
       {
-        "date": "2027-01-21",
+        "date": "2027-01-22",
         "subscribers": 972302,
         "is_actual": false
       },
       {
-        "date": "2027-01-22",
+        "date": "2027-01-23",
         "subscribers": 973813,
         "is_actual": false
       },
       {
-        "date": "2027-01-23",
+        "date": "2027-01-24",
         "subscribers": 975324,
         "is_actual": false
       }
