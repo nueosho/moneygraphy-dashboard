@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:55:51Z",
+  "updated_at": "2026-12-28T05:25:35Z",
   "weekly_comparison": {
     "subscriber": {
       "current": 930000,
@@ -7,14 +7,14 @@
       "rate": 0.11
     },
     "comments": {
-      "current": 44163,
-      "delta": -7352,
-      "rate": -14.27
+      "current": 36805,
+      "delta": -14707,
+      "rate": -28.55
     },
     "views": {
-      "current": 48911779,
-      "delta": -8000660,
-      "rate": -14.06
+      "current": 40765672,
+      "delta": -16180203,
+      "rate": -28.41
     }
   },
   "target_channel": {
@@ -901,6 +901,23 @@
   ],
   "daily_records": [
     {
+      "id": 270,
+      "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
+      "record_date": "2026-12-28",
+      "subscriber_count": 930000,
+      "total_view_count": 8156791,
+      "total_comment_count": 7365,
+      "total_like_count": 53040,
+      "longform_view_count": 4226540,
+      "longform_comment_count": 5325,
+      "longform_like_count": 19988,
+      "shortform_view_count": 3930251,
+      "shortform_comment_count": 2040,
+      "shortform_like_count": 33052,
+      "longform_upload_count": 0,
+      "shortform_upload_count": 0
+    },
+    {
       "id": 269,
       "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
       "record_date": "2026-12-27",
@@ -1477,23 +1494,6 @@
       "shortform_like_count": 32389,
       "longform_upload_count": 0,
       "shortform_upload_count": 0
-    },
-    {
-      "id": 234,
-      "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
-      "record_date": "2026-11-21",
-      "subscriber_count": 916000,
-      "total_view_count": 7700396,
-      "total_comment_count": 5401,
-      "total_like_count": 49538,
-      "longform_view_count": 3905127,
-      "longform_comment_count": 3426,
-      "longform_like_count": 17164,
-      "shortform_view_count": 3795269,
-      "shortform_comment_count": 1975,
-      "shortform_like_count": 32374,
-      "longform_upload_count": 0,
-      "shortform_upload_count": 0
     }
   ],
   "competitors": [
@@ -1504,7 +1504,7 @@
       "subscriber_count": 3750000,
       "weekly_growth": 0,
       "weekly_growth_rate": 0.0,
-      "avg_views_per_video": 844228,
+      "avg_views_per_video": 810975,
       "weekly_upload_count": 5,
       "weekly_longform_count": 5,
       "weekly_shortform_count": 0,
@@ -1646,10 +1646,10 @@
       "subscriber_count": 3380000,
       "weekly_growth": 10000,
       "weekly_growth_rate": 0.32,
-      "avg_views_per_video": 1906243,
-      "weekly_upload_count": 11,
-      "weekly_longform_count": 5,
-      "weekly_shortform_count": 6,
+      "avg_views_per_video": 1895209,
+      "weekly_upload_count": 9,
+      "weekly_longform_count": 4,
+      "weekly_shortform_count": 5,
       "growth_history": [
         {
           "date": "2026-03-25",
@@ -1788,10 +1788,10 @@
       "subscriber_count": 1130000,
       "weekly_growth": 7000,
       "weekly_growth_rate": 0.76,
-      "avg_views_per_video": 649152,
-      "weekly_upload_count": 8,
+      "avg_views_per_video": 567731,
+      "weekly_upload_count": 6,
       "weekly_longform_count": 1,
-      "weekly_shortform_count": 7,
+      "weekly_shortform_count": 5,
       "growth_history": [
         {
           "date": "2026-03-25",
@@ -2001,7 +2001,7 @@
       "subscriber_count": 598000,
       "weekly_growth": 3000,
       "weekly_growth_rate": 0.72,
-      "avg_views_per_video": 148397,
+      "avg_views_per_video": 124164,
       "weekly_upload_count": 6,
       "weekly_longform_count": 1,
       "weekly_shortform_count": 5,
@@ -2193,10 +2193,10 @@
       "subscriber_count": 111000,
       "weekly_growth": 1800,
       "weekly_growth_rate": 2.24,
-      "avg_views_per_video": 36467,
-      "weekly_upload_count": 5,
+      "avg_views_per_video": 36191,
+      "weekly_upload_count": 4,
       "weekly_longform_count": 1,
-      "weekly_shortform_count": 4,
+      "weekly_shortform_count": 3,
       "growth_history": [
         {
           "date": "2026-03-25",
@@ -2537,15 +2537,15 @@
     "avg_views_ranking": [
       {
         "name": "침착맨",
-        "value": 1906243
+        "value": 1895209
       },
       {
         "name": "슈카월드",
-        "value": 844228
+        "value": 810975
       },
       {
         "name": "십이층",
-        "value": 649152
+        "value": 567731
       },
       {
         "name": "머니그라피",
@@ -2553,11 +2553,11 @@
       },
       {
         "name": "민음사TV",
-        "value": 148397
+        "value": 124164
       },
       {
         "name": "SPNS TV",
-        "value": 36467
+        "value": 36191
       },
       {
         "name": "페페스튜디오",
@@ -2575,11 +2575,11 @@
     "upload_freq_ranking": [
       {
         "name": "침착맨",
-        "value": 11
+        "value": 9
       },
       {
         "name": "십이층",
-        "value": 8
+        "value": 6
       },
       {
         "name": "민음사TV",
@@ -2591,7 +2591,7 @@
       },
       {
         "name": "SPNS TV",
-        "value": 5
+        "value": 4
       },
       {
         "name": "페페스튜디오",
@@ -2617,33 +2617,33 @@
       "name": "슈카월드",
       "is_target": 0,
       "subscriber_count": 3750000,
-      "avg_views": 895166,
-      "avg_like_rate": 0.624,
+      "avg_views": 889815,
+      "avg_like_rate": 0.626,
       "avg_comment_rate": 0.068,
-      "short_ratio": 27.1,
-      "video_count": 70
+      "short_ratio": 27.5,
+      "video_count": 69
     },
     {
       "channel_id": "UCUj6rrhMTR9pipbAWBAMvUQ",
       "name": "침착맨",
       "is_target": 0,
       "subscriber_count": 3380000,
-      "avg_views": 2362289,
-      "avg_like_rate": 0.787,
-      "avg_comment_rate": 0.033,
-      "short_ratio": 58.9,
-      "video_count": 107
+      "avg_views": 2282494,
+      "avg_like_rate": 0.784,
+      "avg_comment_rate": 0.032,
+      "short_ratio": 59.0,
+      "video_count": 105
     },
     {
       "channel_id": "UCePdAFPZ5985Y7nPuUcx7uw",
       "name": "십이층",
       "is_target": 0,
       "subscriber_count": 1130000,
-      "avg_views": 726766,
-      "avg_like_rate": 0.581,
+      "avg_views": 736389,
+      "avg_like_rate": 0.582,
       "avg_comment_rate": 0.028,
-      "short_ratio": 86.8,
-      "video_count": 68
+      "short_ratio": 86.6,
+      "video_count": 67
     },
     {
       "channel_id": "UCwXOKS-z1t9u6Axmm3blXug",
@@ -2672,11 +2672,11 @@
       "name": "SPNS TV",
       "is_target": 0,
       "subscriber_count": 111000,
-      "avg_views": 50578,
-      "avg_like_rate": 0.94,
-      "avg_comment_rate": 0.204,
-      "short_ratio": 76.6,
-      "video_count": 47
+      "avg_views": 49130,
+      "avg_like_rate": 0.947,
+      "avg_comment_rate": 0.205,
+      "short_ratio": 78.3,
+      "video_count": 46
     },
     {
       "channel_id": "UC4JuIRh1xXTaxv9rkZP0f1Q",
@@ -2732,7 +2732,7 @@
     "remaining": 70000,
     "data_points": 90,
     "enough_data": true,
-    "predicted_date": "2027-02-11",
+    "predicted_date": "2027-02-12",
     "days_remaining": 46,
     "daily_growth_rate": 1510.8,
     "growth_trend": [
@@ -2887,152 +2887,152 @@
         "is_actual": true
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "subscribers": 931510,
         "is_actual": false
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "subscribers": 933021,
         "is_actual": false
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "subscribers": 934532,
         "is_actual": false
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "subscribers": 936043,
         "is_actual": false
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "subscribers": 937554,
         "is_actual": false
       },
       {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "subscribers": 939064,
         "is_actual": false
       },
       {
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "subscribers": 940575,
         "is_actual": false
       },
       {
-        "date": "2027-01-04",
+        "date": "2027-01-05",
         "subscribers": 942086,
         "is_actual": false
       },
       {
-        "date": "2027-01-05",
+        "date": "2027-01-06",
         "subscribers": 943597,
         "is_actual": false
       },
       {
-        "date": "2027-01-06",
+        "date": "2027-01-07",
         "subscribers": 945108,
         "is_actual": false
       },
       {
-        "date": "2027-01-07",
+        "date": "2027-01-08",
         "subscribers": 946618,
         "is_actual": false
       },
       {
-        "date": "2027-01-08",
+        "date": "2027-01-09",
         "subscribers": 948129,
         "is_actual": false
       },
       {
-        "date": "2027-01-09",
+        "date": "2027-01-10",
         "subscribers": 949640,
         "is_actual": false
       },
       {
-        "date": "2027-01-10",
+        "date": "2027-01-11",
         "subscribers": 951151,
         "is_actual": false
       },
       {
-        "date": "2027-01-11",
+        "date": "2027-01-12",
         "subscribers": 952662,
         "is_actual": false
       },
       {
-        "date": "2027-01-12",
+        "date": "2027-01-13",
         "subscribers": 954172,
         "is_actual": false
       },
       {
-        "date": "2027-01-13",
+        "date": "2027-01-14",
         "subscribers": 955683,
         "is_actual": false
       },
       {
-        "date": "2027-01-14",
+        "date": "2027-01-15",
         "subscribers": 957194,
         "is_actual": false
       },
       {
-        "date": "2027-01-15",
+        "date": "2027-01-16",
         "subscribers": 958705,
         "is_actual": false
       },
       {
-        "date": "2027-01-16",
+        "date": "2027-01-17",
         "subscribers": 960216,
         "is_actual": false
       },
       {
-        "date": "2027-01-17",
+        "date": "2027-01-18",
         "subscribers": 961726,
         "is_actual": false
       },
       {
-        "date": "2027-01-18",
+        "date": "2027-01-19",
         "subscribers": 963237,
         "is_actual": false
       },
       {
-        "date": "2027-01-19",
+        "date": "2027-01-20",
         "subscribers": 964748,
         "is_actual": false
       },
       {
-        "date": "2027-01-20",
+        "date": "2027-01-21",
         "subscribers": 966259,
         "is_actual": false
       },
       {
-        "date": "2027-01-21",
+        "date": "2027-01-22",
         "subscribers": 967770,
         "is_actual": false
       },
       {
-        "date": "2027-01-22",
+        "date": "2027-01-23",
         "subscribers": 969280,
         "is_actual": false
       },
       {
-        "date": "2027-01-23",
+        "date": "2027-01-24",
         "subscribers": 970791,
         "is_actual": false
       },
       {
-        "date": "2027-01-24",
+        "date": "2027-01-25",
         "subscribers": 972302,
         "is_actual": false
       },
       {
-        "date": "2027-01-25",
+        "date": "2027-01-26",
         "subscribers": 973813,
         "is_actual": false
       },
       {
-        "date": "2027-01-26",
+        "date": "2027-01-27",
         "subscribers": 975324,
         "is_actual": false
       }
